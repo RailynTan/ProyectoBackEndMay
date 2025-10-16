@@ -1,3 +1,4 @@
+#Crear las vistas funcionales para poder manejar las operaciones CRUD 
 from django.shortcuts import render, get_object_or_404, redirect
 
 from .models import Producto
@@ -54,4 +55,4 @@ def eliminar_producto(request, id):
 def cliente_regular(request):
 
     return render(request, 'inventario/cliente_regular.html')
-# Create your views here.
+

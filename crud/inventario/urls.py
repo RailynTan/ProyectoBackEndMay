@@ -1,3 +1,4 @@
+#Configurar las URL creando las rutas 
 from django.urls import path
 from . import views
 urlpatterns = [

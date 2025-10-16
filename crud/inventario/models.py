@@ -1,3 +1,4 @@
+#Definir el modelo de datos para los productos
 from django.db import models
 from django.core.validators import MaxLengthValidator
 

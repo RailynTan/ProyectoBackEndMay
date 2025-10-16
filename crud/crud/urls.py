@@ -1,3 +1,4 @@
+#Incluir las vistas solicitadas solicitadas por la aplicacion inventario 
 from django.contrib import admin
 from django.urls import path, include
 
