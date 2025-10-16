@@ -1,0 +1,24 @@
+{% extends 'inventario/base.html' %}
+
+{% block title %}
+   Cliente regular
+{% endblock %}
+
+
+{% block content %}
+
+
+
+  <div class="max-w-2xl mx-auto">
+     <div class="bg-white mb-4 p-6 rounded-lg border border-gray-200">
+       <h1 class="text-3xl font-bold text-gray-800 mb-6">¿Desea registrarse como cliente habitual?</h1>
+       <p class="text-sm text-gray-600">Para elegir porfavor presione un boton</p>
+     </div>
+
+     <div class="flex items-center justify-end space-x-4 pt-6 border-t border-gray-200">
+       <a href="{% url 'nuevo_producto' %}" class="bg-blue-500 hover:scale-105 transition-all ease-in px-2 py-1 rounded">No gracias</a>
+       <a href="{% url 'rec_cli_reg' %}" class="bg-blue-500 hover:scale-105 transition-all ease-in px-2 py-1 rounded">Si, porfavor</a>
+     </div>
+  </div>
+
+{% endblock %}
